@@ -20,3 +20,4 @@ git commit -m "xx"  # 提交
 git log --oneline   # 看历史
 git diff            # 看未暂存的改动
 ```
+这一行是我用 VS Code 加的
