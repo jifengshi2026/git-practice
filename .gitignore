@@ -1,0 +1,21 @@
+# 依赖目录
+node_modules/
+.venv/
+__pycache__/
+
+# 编译产物
+dist/
+build/
+*.exe
+*.o
+
+# 编辑器/系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 密钥与本地配置（永远不要提交）
+.env
+*.key
+*.pem
